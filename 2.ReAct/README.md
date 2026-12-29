@@ -5,7 +5,7 @@
 ## 目录结构
 
 ```text
-ReAct/
+2.ReAct/
 ├── .env.example
 ├── config.py                  # 读取并校验 .env 配置
 ├── main.py                    # 入口：注册工具并运行 ReActAgent
@@ -43,7 +43,7 @@ pip install openai google-search-results
 ## 运行
 
 ```bash
-cd ReAct
+cd 2.ReAct
 python main.py
 ```
 

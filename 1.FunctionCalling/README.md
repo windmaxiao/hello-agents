@@ -5,7 +5,7 @@
 ## 目录结构
 
 ```text
-FunctionCalling/
+1.FunctionCalling/
 ├── .env.example
 ├── .gitignore
 ├── config.py                  # 读取并校验 .env 配置
@@ -41,7 +41,7 @@ pip install openai requests tavily-python
 ## 运行
 
 ```bash
-cd FunctionCalling
+cd 1.FunctionCalling
 python main.py
 ```
 
